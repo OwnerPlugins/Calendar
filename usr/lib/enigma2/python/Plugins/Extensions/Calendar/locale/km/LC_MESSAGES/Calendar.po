@@ -1,13 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-04-17 20:48+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Central Khmer\n"
-"Language: km\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-04-17 20:48+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Central Khmer\nLanguage: km\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "(Search: '{0}')"
 msgstr ""
@@ -786,7 +778,7 @@ msgstr ""
 msgid "October"
 msgstr ""
 
-msgid "Oldest file: {0}\\\\\\\\n"
+msgid "Oldest file: {0}\n"
 msgstr ""
 
 msgid "Orange"
@@ -1053,10 +1045,10 @@ msgstr ""
 msgid "Total events: {0}"
 msgstr ""
 
-msgid "Total files: {0}\\\\\\\\n"
+msgid "Total files: {0}\n"
 msgstr ""
 
-msgid "Total size: {0:.1f} KB\\\\\\\\n"
+msgid "Total size: {0:.1f} KB\n"
 msgstr ""
 
 msgid "Total: %d"

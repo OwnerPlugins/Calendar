@@ -795,7 +795,7 @@ msgstr "Listopad"
 msgid "October"
 msgstr "Říjen"
 
-msgid "Oldest file: {0}\\\\\\\\n"
+msgid "Oldest file: {0}\n"
 msgstr ""
 
 msgid "Orange"
@@ -1063,10 +1063,10 @@ msgstr ""
 msgid "Total events: {0}"
 msgstr ""
 
-msgid "Total files: {0}\\\\\\\\n"
+msgid "Total files: {0}\n"
 msgstr ""
 
-msgid "Total size: {0:.1f} KB\\\\\\\\n"
+msgid "Total size: {0:.1f} KB\n"
 msgstr ""
 
 msgid "Total: %d"
@@ -1095,10 +1095,6 @@ msgstr ""
 
 msgid "Update available!"
 msgstr ""
-"{server_version} {version_server}\n"
-"{installed_version} {version}\n"
-"\n"
-"{update_available}"
 
 msgid "Update cancelled"
 msgstr "Aktualizace zrušena"
@@ -1117,8 +1113,6 @@ msgstr "Chyba aktualizace: %s"
 
 msgid "Update failed"
 msgstr ""
-"Aktualizace selhala:\n"
-"%s"
 
 msgid "Update failed and backup restore also failed!"
 msgstr "Aktualizace selhala a obnovení zálohy se také nezdařilo!"

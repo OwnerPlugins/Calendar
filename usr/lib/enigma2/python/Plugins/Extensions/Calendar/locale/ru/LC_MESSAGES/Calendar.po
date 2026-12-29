@@ -796,8 +796,8 @@ msgid "October"
 msgstr "Октябрь"
 
 #, fuzzy
-msgid "Oldest file: {0}\\\\\\\\n"
-msgstr "Самый старый файл: {0}\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
+msgid "Oldest file: {0}\n"
+msgstr "Самый старый файл: {0}\n"
 
 msgid "Orange"
 msgstr "Оранжевый"
@@ -1065,12 +1065,12 @@ msgid "Total events: {0}"
 msgstr "Всего событий: {0}"
 
 #, fuzzy
-msgid "Total files: {0}\\\\\\\\n"
-msgstr "Всего файлов: {0}\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
+msgid "Total files: {0}\n"
+msgstr "Всего файлов: {0}\n"
 
 #, fuzzy
-msgid "Total size: {0:.1f} KB\\\\\\\\n"
-msgstr "Общий размер: {0:.1f} КБ\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
+msgid "Total size: {0:.1f} KB\n"
+msgstr "Общий размер: {0:.1f} КБ\n"
 
 msgid "Total: %d"
 msgstr "Итого: %d"
@@ -1097,11 +1097,7 @@ msgid "Unable to play test sound"
 msgstr "Невозможно воспроизвести тестовый звук"
 
 msgid "Update available!"
-msgstr "Доступно обновление!"
-"Доступно обновление!{server_version} {version_server}\n"
-"{installed_version} {version}\n"
-"\n"
-"{update_available}"
+msgstr ""
 
 msgid "Update cancelled"
 msgstr "Обновление отменено"
