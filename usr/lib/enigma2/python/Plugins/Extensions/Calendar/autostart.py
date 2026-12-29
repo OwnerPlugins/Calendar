@@ -77,7 +77,9 @@ def autostart_main(reason, session=None, **kwargs):
 
             # Get the actual check interval from config
             check_interval = get_check_interval()
-            print("[CalendarAutostart] Monitoring started with %d second interval" % check_interval)
+            print(
+                "[CalendarAutostart] Monitoring started with %d second interval" %
+                check_interval)
             print("[CalendarAutostart] Autostart completed successfully")
 
         except Exception as e:
