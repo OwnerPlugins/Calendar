@@ -1,13 +1,5 @@
 msgid ""
-msgstr ""
-"Project-Id-Version: enigma 2\n"
-"PO-Revision-Date: 2026-04-17 20:48+0000\n"
-"Last-Translator:  <EMAIL@ADDRESS>\n"
-"Language-Team: Indonesian <translation-team-id@lists.sourceforge.net>\n"
-"Language: id\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=ASCII\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: enigma 2\nPO-Revision-Date: 2026-04-17 20:48+0000\nLast-Translator:  <EMAIL@ADDRESS>\nLanguage-Team: Indonesian <translation-team-id@lists.sourceforge.net>\nLanguage: id\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "(Search: '{0}')"
 msgstr "(Cari: '{0}')"
@@ -787,8 +779,8 @@ msgid "October"
 msgstr "Oktober"
 
 #, fuzzy
-msgid "Oldest file: {0}\\\\\\\\n"
-msgstr "File tertua: {0}\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
+msgid "Oldest file: {0}\n"
+msgstr "File tertua: {0}\n"
 
 msgid "Orange"
 msgstr "Oranye"
@@ -1055,12 +1047,12 @@ msgid "Total events: {0}"
 msgstr "Jumlah acara: {0}"
 
 #, fuzzy
-msgid "Total files: {0}\\\\\\\\n"
-msgstr "Total file: {0}\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
+msgid "Total files: {0}\n"
+msgstr "Total file: {0}\n"
 
 #, fuzzy
-msgid "Total size: {0:.1f} KB\\\\\\\\n"
-msgstr "Ukuran total: {0:.1f} KB\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\n"
+msgid "Total size: {0:.1f} KB\n"
+msgstr "Ukuran total: {0:.1f} KB\n"
 
 msgid "Total: %d"
 msgstr "Jumlah: %d"

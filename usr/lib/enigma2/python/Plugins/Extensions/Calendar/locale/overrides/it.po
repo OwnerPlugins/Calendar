@@ -1,0 +1,20 @@
+# Reviewed translations for "it": applied at every run of update_translations.py.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: it\n"
+
+msgid "Edit Date"
+msgstr "Modifica data"
+
+msgid "Edit Holiday"
+msgstr "Modifica festività"
+
+msgid "Holiday"
+msgstr "Festività"
+
+msgid "New Date"
+msgstr "Nuova data"
+
+msgid "Remove Date"
+msgstr "Rimuovi data"
